@@ -4,8 +4,8 @@
 - [x]  DeviseUserの設定
 - [x]  TOPページの設定
 - [x]  ログイン後にログインを出力
-- [ ]  辞書ファイルの設定
-- [ ]  bootstrapの設定
+- [x]  辞書ファイルの設定
+- [x]  bootstrapの設定
 - [ ]  bootstrapフォームの設定
 - [ ]  rubcopの設定
 - [ ]  bulletの設定
