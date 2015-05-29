@@ -7,8 +7,8 @@
 - [x]  辞書ファイルの設定
 - [x]  bootstrapの設定
 - [ ]  bootstrapフォームの設定
-- [ ]  rubcopの設定
-- [ ]  bulletの設定
+- [x]  rubcopの設定
+- [x]  bulletの設定
 - [ ]  rails adminの設定
 - [ ]  capybaraの設定
 - [ ]  enum_helpの設定
