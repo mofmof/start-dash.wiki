@@ -9,7 +9,7 @@
 - [ ]  bootstrapフォームの設定
 - [x]  rubcopの設定
 - [x]  bulletの設定
-- [ ]  rails adminの設定
+- [x]  rails adminの設定
 - [ ]  capybaraの設定
 - [ ]  enum_helpの設定
 - [ ]  HerokuのセットアップをREADMEに記載
