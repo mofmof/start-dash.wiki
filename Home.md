@@ -10,11 +10,11 @@
 - [x]  rubcopの設定
 - [x]  bulletの設定
 - [x]  rails adminの設定
-- [ ]  capybaraの設定
+- [x]  capybaraの設定
 - [ ]  enum_helpの設定
 - [ ]  HerokuのセットアップをREADMEに記載
-- [ ]  ScaffoldGeneratorを拡張してbootstrap適用状態で生成出来るようにする
-- [ ]  seed_fuの設定
+- [x]  ScaffoldGeneratorを拡張してbootstrap適用状態で生成出来るようにする
+- [x]  seed_fuの設定
 
 ## その他入れて欲しいgem
 -  gem 'letter_opener'
